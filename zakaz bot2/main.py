@@ -4,8 +4,8 @@ from telegram.ext import Updater, CommandHandler, MessageHandler, CallbackQueryH
     CallbackContext, PreCheckoutQueryHandler
 import db
 
-TOKEN = '8730471291:AAHLN5VGocHh0ziHFCiGjx1dyL6Z-UP6Jfg'
-PROVIDER_TOKEN = '398062629:TEST:999999999_F91D8F69C042267444B74CC0B3C747757EB0E065'
+TOKEN = ''
+PROVIDER_TOKEN = ''
 
 (
     NAME,
